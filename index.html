@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brightons Photostudio Mombasa</title>
+
+  <!-- main stylesheet -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- Font Awesome (keep if you need icons) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="header_nav" aria-label="Main navigation">
+        <a href="/about">About</a>
+        <a href="/photographyexperience">Photography Experience</a>
+        <a href="/events">Events</a>
+        <a href="/shop">Shop</a>
+      </nav>
+
+      <div class="header_cta">
+        <a
+          href="https://wa.me/254728210232?text=Hi%20there!%20I%20just%20visited%20your%20website"
+          rel="noopener"
+        >
+          <button type="button" aria-label="Register on WhatsApp">👉🏼 Register</button>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <h1 id="hero-heading">Brightons Photostudio <span>— Mombasa</span></h1>
+        <h3>Capture the moments, <span>LIMITLESS POSSIBILITIES</span></h3>
+        <hr>
+      </div>
+    </section>
+
+    <section class="aboutus" aria-labelledby="about-heading">
+      <div class="container Aboutus_intro">
+        <h2 id="about-heading">About Us</h2>
+        <p>
+          At Brighton Photostudio, we are passionate about capturing life’s precious moments through
+          photography. Our journey began in December 2024 when George Brighton discovered a love for
+          photography. Since then we’ve grown into a team of dedicated professionals who share a
+          common goal: to help our clients preserve their memories and tell their stories through
+          beautiful, high-quality work.
+        </p>
+      </div>
+
+      <div class="container Aboutus_image-row">
+        <img src="person.jpeg" alt="Photographer with camera" />
+        <img src="camera.jpeg" alt="Camera close-up" />
+      </div>
+    </section>
+
+    <section class="photography-experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <h2 id="experience-heading">Photography Experience</h2>
+        <p>
+          With over 5 years of professional photography experience, I specialize in capturing
+          timeless and authentic moments across weddings, portraits, family sessions, events, and
+          commercial photography. I’ve worked with a diverse range of clients—from individuals and
+          families to local brands—and continually refine my craft in studio lighting, editing, and
+          creative direction. From consultation to final delivery, my goal is to create a
+          comfortable, collaborative experience that results in images clients truly love.
+        </p>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="events" aria-labelledby="events-heading">
+      <div class="container">
+        <h2 id="events-heading">Events</h2>
+        <p>
+          Whether it's a corporate gathering, birthday, product launch, or private celebration, we
+          capture the energy, emotion, and key moments of every event. Our packages include
+          high-resolution edited photos, quick turnaround, and optional add-ons like photo booths or
+          same-day highlights. No event is too big or small—let us help you relive your event, one
+          photo at a time.
+        </p>
+
+        <h4><i class="fa-solid fa-message" aria-hidden="true"></i> Register for events</h4>
+        <p>Sign up for our photography services via WhatsApp.</p>
+        <p>
+          <a
+            href="https://wa.me/254728210232?text=Hello%20Brighton%20Photostudio%20—%20I%20want%20to%20book%20an%20event%20photoshoot"
+            rel="noopener"
+          >
+            Register on WhatsApp
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <section class="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading">Contact</h2>
+
+        <p class="contactinfo">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <a href="tel:+254728210232">+254 728 210232</a>
+        </p>
+
+        <p class="contactinfo">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <a href="mailto:dewoigeorges@gmail.com">dewoigeorges@gmail.com</a>
+        </p>
+
+        <p class="contactinfo">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          <span>421 - 30100, Diani</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="shop" aria-labelledby="shop-heading">
+      <div class="container">
+        <h2 id="shop-heading">Shop</h2>
+        <p>
+          Explore fine art prints, framed photography, digital downloads, and exclusive session
+          packages. We offer gift cards and seasonal promotions. Every purchase supports our studio
+          and helps us keep capturing the moments that matter.
+        </p>
+      </div>
+    </section>
+
+    <div class="studio-image container">
+      <img src="image 2.jpg" alt="Brightons Photostudio studio space" />
+    </div>
+
+    <section class="booking" aria-labelledby="booking-heading">
+      <div class="container">
+        <h2 id="booking-heading">Booking request</h2>
+
+        <form id="booking-form" action="#" method="post" novalidate>
+          <label for="first-name">First name</label>
+          <input id="first-name" name="firstName" type="text" placeholder="Enter first name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Enter email" required>
+
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Enter phone number" required>
+
+          <label for="session-type">Type of session</label>
+          <input id="session-type" name="sessionType" type="text" placeholder="e.g. Wedding, Portrait" required>
+
+          <label for="message">Additional details (optional)</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us more about your request"></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer
